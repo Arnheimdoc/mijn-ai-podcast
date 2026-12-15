@@ -1,21 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://itunes.com">
   <channel>
     <title>Mijn Dagelijkse AI Podcast</title>
     <link>https://arnheimdoc.github.io/mijn-ai-podcast</link>
     <description>Automatisch gegenereerd AI nieuws</description>
     <language>nl-nl</language>
     <itunes:image href="https://arnheimdoc.github.io/mijn-ai-podcast/cover.jpg"/>
-    <image>
-      <url>https://arnheimdoc.github.io/mijn-ai-podcast/cover.jpg</url>
-      <title>Mijn Dagelijkse AI Podcast</title>
-      <link>https://arnheimdoc.github.io/mijn-ai-podcast</link>
-    </image>
     <item>
-      <title>Oracle en Perplexity zetten vol in op AI (15-12)</title>
-      <enclosure url="https://arnheimdoc.github.io/mijn-ai-podcast/ai-nieuws-2026-12-15-1004.mp3" type="audio/mpeg" length="1000000"/>
-      <guid isPermaLink="false">2026-12-15-1004</guid>
-      <pubDate>Tue, 15 Dec 2026 10:04:34 GMT</pubDate>
+      <title>GPT-6.3 kijkt en luistert, AI verdubbelt overal (15-12)</title>
+      <enclosure url="https://arnheimdoc.github.io/mijn-ai-podcast/ai-nieuws-2026-12-15-1742.mp3" type="audio/mpeg" length="1000000"/>
+      <guid isPermaLink="false">2026-12-15-1742</guid>
+      <pubDate>Tue, 15 Dec 2026 17:42:50 GMT</pubDate>
     </item>
   </channel>
 </rss>
