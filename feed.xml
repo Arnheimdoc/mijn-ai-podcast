@@ -2,15 +2,15 @@
 <rss version="2.0" xmlns:itunes="http://itunes.com">
   <channel>
     <title>Mijn Dagelijkse AI Podcast</title>
-    <link>https://github.io</link>
+    <link>https://arnheimdoc.github.io/mijn-ai-podcast</link>
     <description>Automatisch gegenereerd AI nieuws</description>
     <language>nl-nl</language>
-    <itunes:image href="https://github.io"/>
+    <itunes:image href="https://arnheimdoc.github.io/mijn-ai-podcast/cover.jpg"/>
     <item>
-      <title>AI Nieuws - 15-12-2026 (09:27)</title>
-      <enclosure url="https://github.io" type="audio/mpeg" length="1000000"/>
-      <guid isPermaLink="false">2026-12-15-0927</guid>
-      <pubDate>Tue, 15 Dec 2026 09:27:36 GMT</pubDate>
+      <title>Oracle en Perplexity zetten vol in op AI (15-12)</title>
+      <enclosure url="https://arnheimdoc.github.io/mijn-ai-podcast/ai-nieuws-2026-12-15-1004.mp3" type="audio/mpeg" length="1000000"/>
+      <guid isPermaLink="false">2026-12-15-1004</guid>
+      <pubDate>Tue, 15 Dec 2026 10:04:34 GMT</pubDate>
     </item>
   </channel>
 </rss>
