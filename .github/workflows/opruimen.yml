@@ -1,0 +1,50 @@
+name: Verwijder oude podcasts (> 3 weken)
+
+on:
+  schedule:
+    - cron: '0 3 * * *' # Draait elke nacht automatisch om 03:00 uur UTC
+  workflow_dispatch:     # Geeft je een knop om het ook handmatig te testen
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Haal repository op
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verwijder MP3 bestanden ouder dan 21 dagen en werk podcast.xml bij
+        run: |
+          python3 -c '
+          import os, subprocess, time, re
+
+          grens = time.time() - (21 * 86400)
+          verwijderd = []
+
+          for f in os.listdir("."):
+              if f.endswith(".mp3"):
+                  res = subprocess.check_output(["git", "log", "-1", "--format=%ct", "--", f]).decode().strip()
+                  if res and int(res) < grens:
+                      os.remove(f)
+                      verwijderd.append(f)
+
+          if verwijderd and os.path.exists("podcast.xml"):
+              with open("podcast.xml", "r", encoding="utf-8") as xml_file:
+                  content = xml_file.read()
+              for f in verwijderd:
+                  content = re.sub(r"\s*<item>[\s\S]*?" + re.escape(f) + r"[\s\S]*?</item>", "", content)
+              with open("podcast.xml", "w", encoding="utf-8") as xml_file:
+                  xml_file.write(content)
+          '
+
+      - name: Sla wijzigingen op
+        run: |
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git diff-index --quiet HEAD || git commit -m "Automatische opschoning: afleveringen > 3 weken verwijderd"
+          git push
