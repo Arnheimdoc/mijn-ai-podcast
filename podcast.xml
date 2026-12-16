@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://itunes.com">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
     <title>Mijn Dagelijkse AI Podcast</title>
     <link>https://arnheimdoc.github.io/mijn-ai-podcast</link>
@@ -12,6 +12,12 @@
       <link>https://arnheimdoc.github.io/mijn-ai-podcast</link>
     </image>
     <item>
+      <title>AI wordt simpeler, Adobe zet de rem op</title>
+      <enclosure url="https://arnheimdoc.github.io/mijn-ai-podcast/ai-nieuws-2026-12-16-1644.mp3" type="audio/mpeg" length="1000000"/>
+      <guid isPermaLink="false">2026-12-16-1644</guid>
+      <pubDate>Wed, 16 Dec 2026 16:44:12 GMT</pubDate>
+    </item>
+<item>
       <title>OpenAI wil agents simpeler, Adobe zet AI op pauze</title>
       <enclosure url="https://arnheimdoc.github.io/mijn-ai-podcast/ai-nieuws-2026-12-16-1639.mp3" type="audio/mpeg" length="9"/>
       <guid isPermaLink="false">2026-12-16-1639</guid>
