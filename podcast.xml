@@ -12,6 +12,13 @@
       <link>https://arnheimdoc.github.io/mijn-ai-podcast</link>
     </image>
     <item>
+      <title>Jouw stem opgenomen? Hacker luisterde mee</title>
+      <enclosure url="https://arnheimdoc.github.io/mijn-ai-podcast/ai-nieuws-2027-01-02-0632.mp3" type="audio/mpeg" length="6337536"/>
+      <guid isPermaLink="false">2027-01-02-0632</guid>
+      <pubDate>Sat, 02 Jan 2027 06:32:12 GMT</pubDate>
+      <itunes:duration>407</itunes:duration>
+    </item>
+<item>
       <title>FBI onderzoekt hack op Googles geheime AI-code</title>
       <enclosure url="https://arnheimdoc.github.io/mijn-ai-podcast/ai-nieuws-2026-12-30-1602.mp3" type="audio/mpeg" length="6442752"/>
       <guid isPermaLink="false">2026-12-30-1602</guid>
